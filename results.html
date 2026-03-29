@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tulokset - Kasvitarha</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="logo">Kasvitarha</div>
+      <nav class="nav">
+        <a href="index.html">Etusivu</a>
+        <a href="products.html">Tuotteet</a>
+        <a href="contact.html">Yhteystiedot</a>
+        <a href="results.html">Tulokset</a>
+      </nav>
+    </header>
+
+    <main class="results-page">
+      <section class="results-hero">
+        <h1>Testitulokset</h1>
+        <p>Tälle sivulle on koottu sivuston fonttitiedot sekä testien kuvankaappaukset.</p>
+      </section>
+
+      <div class="results-grid">
+        <section class="card">
+          <h2>Fontti</h2>
+          <p>Käytetty fontti:
+            <a href="https://fonts.google.com/specimen/Poppins" target="_blank">Google Fonts - Poppins</a>
+          </p>
+
+          <div class="code-box">
+<pre>@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+}</pre>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Validaatio</h2>
+          <p>Tähän lisätään HTML-validatorin kuvankaappaus.</p>
+          <img src="img/validator.png" alt="Validatorin tulos" class="result-image">
+        </section>
+
+        <section class="card">
+          <h2>Lighthouse</h2>
+          <p>Tähän lisätään Lighthouse-testin kuvankaappaus.</p>
+          <img src="img/lighthouse.png" alt="Lighthouse-tulos" class="result-image">
+        </section>
+
+        <section class="card">
+          <h2>Kontrasti / WAVE</h2>
+          <p>Tähän lisätään WAVE-testin kuvankaappaus.</p>
+          <img src="img/wave.png" alt="WAVE-tulos" class="result-image">
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Kasvitarha</p>
+    </footer>
+  </div>
+</body>
+</html>
